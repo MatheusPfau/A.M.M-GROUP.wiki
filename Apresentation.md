@@ -16,3 +16,4 @@ Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Pres
 #### MANUELA DE CARIA BERTANHA
 
 #### MATHEUS GUARNIERI PFAU FERREIRA
+Sou o Matheus Pfau, curso Sistemas de Informação, minhas áreas de interesse na procura de estágio são as voltadas tanto para área de Segurança da Informação quanto ao Desenvolvimento de Apps e Páginas Web, pretendo atuar no futuro no desenvolvimento de tecnologias voltadas as próteses biônicas com auxilio da engenharia biomédica
