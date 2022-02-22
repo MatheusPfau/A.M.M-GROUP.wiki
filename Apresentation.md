@@ -17,4 +17,4 @@ Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Pres
 Olá, me chamo Manuela e sou estudante do 3º semestre de Sistemas de Informação na Universidade Presbiteriana Mackenzie. Atualmente, estagio em uma startup de tecnologia, na área de desenvolvimento web.
 
 #### MATHEUS GUARNIERI PFAU FERREIRA
-Sou o Matheus Pfau, curso Sistemas de Informação, minhas áreas de interesse na procura de estágio são as voltadas tanto para área de Segurança da Informação quanto ao Desenvolvimento de Apps e Páginas Web, pretendo atuar no futuro no desenvolvimento de tecnologias voltadas as próteses biônicas com auxilio da engenharia biomédica
+Sou o Matheus Pfau, curso Sistemas de Informação, minhas áreas de interesse na procura de estágio são as voltadas tanto para área de Segurança da Informação quanto ao Desenvolvimento de Apps e Páginas Web, pretendo atuar no futuro no desenvolvimento de tecnologias voltadas as próteses biônicas com auxílio da engenharia biomédica.
