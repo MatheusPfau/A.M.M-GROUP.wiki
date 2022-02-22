@@ -5,7 +5,8 @@
 #### Tema do projeto:
 Intermediário entre a compra e venda de ingressos de festas, musicais e shows.
 
-#### Nome do projeto: Mais Eventos
+#### Nome do projeto: 
+Mais Eventos
 
 ## Integrantes
 
