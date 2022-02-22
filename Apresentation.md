@@ -1,8 +1,8 @@
 # Integrantes do projeto
 
-### Arthur Bernardo Escorcio Hardt
+#### ARTHUR BERNARDO ESCORCIO HARDT
 Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Presbiteriana Mackenzie. Atualmente estou estagiando na área de Segurança da Informação, com Softwares de segurança da IBM.
 
-### MANUELA DE CARIA BERTANHA
+#### MANUELA DE CARIA BERTANHA
 
-### MATHEUS GUARNIERI PFAU FERREIRA
+#### MATHEUS GUARNIERI PFAU FERREIRA
