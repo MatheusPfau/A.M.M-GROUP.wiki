@@ -1,6 +1,4 @@
-## Projeto de Uberização 
-
-## Joy's Festival
+## Projeto de Uberização - Joy's Festival
  
 
 #### TEMA DO PROJETO
