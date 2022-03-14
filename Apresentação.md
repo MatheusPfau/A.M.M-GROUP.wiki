@@ -8,7 +8,7 @@ O projeto terá a função de fazer o intermediário entre a compra e venda de i
 * Reembolso
 <table>
 <tr>
-<td>#### PÚBLICO ALVO</td>
+<td>PÚBLICO ALVO</td>
 </tr>
 <tr>
 <td>Jovens (entre 18 - 25 anos)</td>
