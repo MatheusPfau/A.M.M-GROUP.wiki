@@ -3,14 +3,16 @@
 ## Detalhes do projeto
 
 #### Tema do projeto:
-Intermediário entre a compra e venda de ingressos de festas, musicais e shows.
+Intermediário entre a compra e venda de ingressos para festas.
 
 #### Nome do projeto: 
 Mais Eventos
 
 #### Pontos a desenvolver
 * Reembolso
-* Público alvo: jovens
+
+#### Publico alvo
+* Jovens (entre 18 - 25 anos)
 
 ## Integrantes
 
