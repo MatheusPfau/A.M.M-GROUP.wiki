@@ -1,18 +1,18 @@
 ## Projeto de Uberização 
 
-#### Nome do projeto: 
-Mais Eventos
+#### + EVENTOS 
 
-#### TEMA
+
+#### TEMA DO PROJETO
 O projeto terá a função de fazer o intermediário entre a compra e venda de ingressos para festivais e eventos musicais.
 
 #### Pontos a desenvolver
 * Reembolso
 
-#### Publico alvo
+#### PÚBLICO ALVO
 * Jovens (entre 18 - 25 anos)
 
-## Integrantes
+## INTEGRANTES
 
 #### ARTHUR BERNARDO ESCORCIO HARDT
 Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Presbiteriana Mackenzie. Atualmente estou estagiando na área de Segurança da Informação, com Softwares de segurança da IBM. Apaixonado por tecnologia desde criança, o que me permitiu ter maior facilidade para o aprendizado de software, hardware e outras coisas relacionadas a tecnologia.
