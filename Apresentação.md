@@ -3,12 +3,12 @@
 <table>
 <tr>
 <td>TEMA DO PROJETO</td>
+<td>O projeto terá a função de fazer o intermediário entre a compra e venda de ingressos para festivais e eventos musicais.
 </tr>
 <tr>
 <td>PÚBLICO ALVO</td>
 </tr>
 <tr>
-<td>O projeto terá a função de fazer o intermediário entre a compra e venda de ingressos para festivais e eventos musicais.
 </td>
 <td>Jovens (entre 18 - 25 anos)</td>
 </tr>
