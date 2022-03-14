@@ -6,7 +6,11 @@ O projeto terá a função de fazer o intermediário entre a compra e venda de i
 
 #### Pontos a desenvolver
 * Reembolso
-
+<table>
+<tr>
+<td>Faixa etária</td>
+</tr>
+</table>
 #### PÚBLICO ALVO
 * Jovens (entre 18 - 25 anos)
 
