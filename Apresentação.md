@@ -1,7 +1,7 @@
 ## Projeto de Uberização 
 
-#### + EVENTOS 
-
+## Joy's Festival
+ 
 
 #### TEMA DO PROJETO
 O projeto terá a função de fazer o intermediário entre a compra e venda de ingressos para festivais e eventos musicais.
