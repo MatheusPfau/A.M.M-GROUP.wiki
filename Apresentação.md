@@ -1,10 +1,14 @@
 ## Projeto de Uberização - Joy's Festival 
 #### TEMA DO PROJETO
-O projeto terá a função de fazer o intermediário entre a compra e venda de ingressos para festivais e eventos musicais.
+Desenvolvimento de um sistema para intermediar a compra e venda de ingressos para eventos, sendo eles shows e festivais de música.
+
+#### Objetivos
+Almejamos que a plataforma conecte os amantes da música em um único lugar. Sendo assim, diversas empresas poderão cadastrar os seus eventos, permitindo que os clientes visualizem a descrição de cada um deles e realizem a compra de seus ingressos.
+
 <table>
 <tr>
 <td>:triangular_flag_on_post:  PÚBLICO ALVO</td>
-<td>Classificação Etária - Jovens (entre 18 - 25 anos)</td>
+<td>Todo e qualquer interessado na compra de ingressos para shows e festivais.<br>Classificação Etária - necessário ter mais de 18 anos para se cadastrar na plataforma.</td>
 </tr>
 <tr>
 <td>:bar_chart:  POLÍTICA DE PRIVACIDADE </td>
