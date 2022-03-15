@@ -1,8 +1,9 @@
 ## Projeto de Uberização - Joy's Festival 
-#### TEMA DO PROJETO
+
+## TEMA DO PROJETO
 Desenvolvimento de um sistema para intermediar a compra e venda de ingressos para eventos, sendo eles shows e festivais de música.
 
-#### Objetivos
+## Objetivos
 Almejamos que a plataforma conecte os amantes da música em um único lugar. Sendo assim, diversas empresas poderão cadastrar os seus eventos, permitindo que os clientes visualizem a descrição de cada um deles e realizem a compra de seus ingressos.
 
 <table>
@@ -21,7 +22,7 @@ Almejamos que a plataforma conecte os amantes da música em um único lugar. Sen
 </table>
 
 
-#### INTEGRANTES DO PROJETO
+## INTEGRANTES DO PROJETO
 
 #### ARTHUR BERNARDO ESCORCIO HARDT
 Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Presbiteriana Mackenzie. Atualmente estou estagiando na área de Segurança da Informação, com Softwares de segurança da IBM. Apaixonado por tecnologia desde criança, o que me permitiu ter maior facilidade para o aprendizado de software, hardware e outras coisas relacionadas a tecnologia.
