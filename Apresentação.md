@@ -12,7 +12,7 @@ O projeto terá a função de fazer o intermediário entre a compra e venda de i
 </tr>
 <tr>
 <td>:moneybag:  REGRA DE CANCELAMENTO DE COMPRA</td>
-<td>Em caso de arrependimento, o comprador poderá solicitar o cancelamento da compra ao time da Joy's Festival, com reembolso do valor integral pago, em até 07 (sete) dias da data da compra, desde que o evento não tenha ocorrido </td>
+<td>Em caso de arrependimento, o comprador poderá solicitar o cancelamento da compra ao time da Joy's Festival, com reembolso do valor integral pago em até 07 (sete) dias da data da compra, desde que o evento não tenha ocorrido </td>
 </tr>
 </table>
 
