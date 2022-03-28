@@ -37,5 +37,5 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 
 # Especificações Casos de Uso
 
-# Prótotipo 
+# Protótipo
   
