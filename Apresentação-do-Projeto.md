@@ -33,4 +33,9 @@ Olá, me chamo Manuela Bertanha e sou estudante de Sistemas de Informação, na 
 #### MATHEUS GUARNIERI PFAU FERREIRA
 Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas áreas de Desenvolvimento Web / Mobile como também em Segurança da Informação, pretendo atuar no futuro na áreas de análise de segurança / pentest, atualmente estou no terceiro semestre do curso de Sistema de Informação pela Universidade Presbiteriana Mackenzie.
 
+# Diagrama Casos de Uso
+
+# Especificações Casos de Uso
+
+# Prótotipo 
   
