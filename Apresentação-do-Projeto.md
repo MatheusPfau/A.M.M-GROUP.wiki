@@ -34,6 +34,7 @@ Olá, me chamo Manuela Bertanha e sou estudante de Sistemas de Informação, na 
 Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas áreas de Desenvolvimento Web / Mobile como também em Segurança da Informação, pretendo atuar no futuro na áreas de análise de segurança / pentest, atualmente estou no terceiro semestre do curso de Sistema de Informação pela Universidade Presbiteriana Mackenzie.
 
 # Diagrama Casos de Uso
+![image](https://user-images.githubusercontent.com/85353380/160418785-58cda10f-de9d-4957-b726-b08288049e5f.png)
 
 
 # Especificações Casos de Uso
