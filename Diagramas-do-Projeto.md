@@ -1,11 +1,11 @@
-## Diagrama de Domínio
+## Diagrama de Classes de Domínio
 ![Diagrama de Domínio Final (1)](https://user-images.githubusercontent.com/80272512/160684302-59c451cb-751d-4e6e-a2e9-de94511fec64.png)
 <br>
 <p2>Para melhor visualização, clique aqui :point_down:</p2>
 <br>
 https://user-images.githubusercontent.com/80272512/160682897-1f555ba7-dfa8-428b-86d4-ec4f265562c3.png
 
-## Diagramas de Atividade
+## Diagramas de Atividades
 <p1>Cenário do Comprador</p1>
 ![Diagrama de Atividade 2](https://user-images.githubusercontent.com/80272512/160688863-8f25ba8c-b50f-479d-9e35-dac04fce9ff2.png)
 <br>
@@ -14,7 +14,7 @@ https://user-images.githubusercontent.com/80272512/160682897-1f555ba7-dfa8-428b-
 https://user-images.githubusercontent.com/80272512/160688863-8f25ba8c-b50f-479d-9e35-dac04fce9ff2.png
 
 
-## Diagrama Casos de Uso
+## Diagrama de Casos de Uso
 ![image](https://user-images.githubusercontent.com/85353380/160670959-31d2f0d2-e739-4a80-9107-2a321ca165b4.png)
 <br>
 <p2>Para melhor visualização, clique aqui :point_down:</p2>
