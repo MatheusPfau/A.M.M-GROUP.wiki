@@ -6,7 +6,15 @@
 https://user-images.githubusercontent.com/80272512/160682897-1f555ba7-dfa8-428b-86d4-ec4f265562c3.png
 
 ## Diagramas de Atividades
-<p1>Cenário do Comprador</p1>
+<p1>Cenário de Negociação de Ingressos</p1>
+![esse](https://user-images.githubusercontent.com/80272512/160699910-d75df1e2-359a-413e-a6e0-cc115d19f6c6.png)
+<br>
+<p2>Para melhor visualização, clique aqui :point_down:</p2>
+<br>
+https://user-images.githubusercontent.com/80272512/160699910-d75df1e2-359a-413e-a6e0-cc115d19f6c6.png
+
+
+<p1>Cenário de Publicação de Ingressos</p1>
 ![Diagrama de Atividade 2](https://user-images.githubusercontent.com/80272512/160688863-8f25ba8c-b50f-479d-9e35-dac04fce9ff2.png)
 <br>
 <p2>Para melhor visualização, clique aqui :point_down:</p2>
