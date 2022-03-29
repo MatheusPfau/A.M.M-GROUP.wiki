@@ -4,4 +4,4 @@
 # Diagrama de Domínio
 ![Diagrama de Domínio Final (1)](https://user-images.githubusercontent.com/80272512/160684302-59c451cb-751d-4e6e-a2e9-de94511fec64.png)
 <p>Para melhor visualização, clique aqui</p>
-<a href=“https://user-images.githubusercontent.com/80272512/160682897-1f555ba7-dfa8-428b-86d4-ec4f265562c3.png“>Diagrama de Domínio</a>
+![exemplo](https://user-images.githubusercontent.com/80272512/160682897-1f555ba7-dfa8-428b-86d4-ec4f265562c3.png“)
