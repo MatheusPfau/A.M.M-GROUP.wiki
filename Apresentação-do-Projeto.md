@@ -38,21 +38,5 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 
 # Especificações Casos de Uso
 
-### Casos de uso - Cancelar pedido - Visão Cliente
-|                    |                                                                                        |
-| ------------------ | -------------------------------------------------------------------------------------- |
-| Identificador      | CDU001                                                                                 |
-| Nome               | Cancela pedido                                                                         |
-| Atores             | Cliente                                                                                |
-| Sumário            | Caso o cliente desista da compra, ele pode cancelar o pedido e ter o valor reembolsado |
-| Complexidade       | Alta                                                                                   |
-| Regras de Negócio  |                                                                                        |
-| Pré-condições      | Devem faltar mais de 7 dias para o evento                                              |
-| Pós-condição       | Forma de pagamento deve reembolsar o valor                                             |
-| Pontos de inclusão | Não há                                                                                 |
-| Ponto de exclusão  | Não há                                                                                 |
-
-
-
 # Protótipo
   
