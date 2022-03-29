@@ -23,11 +23,11 @@ https://user-images.githubusercontent.com/80272512/160688863-8f25ba8c-b50f-479d-
 
 
 ## Diagrama de Casos de Uso
-![image](https://user-images.githubusercontent.com/85353380/160670959-31d2f0d2-e739-4a80-9107-2a321ca165b4.png)
+![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/80272512/160704749-28f7a6b6-31ff-4c04-b101-f77c5524284b.png)
 <br>
 <p2>Para melhor visualização, clique aqui :point_down:</p2>
 <br> 
-https://user-images.githubusercontent.com/85353380/160670959-31d2f0d2-e739-4a80-9107-2a321ca165b4.png
+https://user-images.githubusercontent.com/80272512/160704749-28f7a6b6-31ff-4c04-b101-f77c5524284b.png
 
 
 
