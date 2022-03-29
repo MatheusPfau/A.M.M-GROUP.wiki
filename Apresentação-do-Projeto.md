@@ -34,9 +34,25 @@ Olá, me chamo Manuela Bertanha e sou estudante de Sistemas de Informação, na 
 Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas áreas de Desenvolvimento Web / Mobile como também em Segurança da Informação, pretendo atuar no futuro na áreas de análise de segurança / pentest, atualmente estou no terceiro semestre do curso de Sistema de Informação pela Universidade Presbiteriana Mackenzie.
 
 # Diagrama Casos de Uso
-![image](https://user-images.githubusercontent.com/85353380/160419888-ed97b82f-52be-4f36-a7ee-c4ffeade4c45.png)
+![image](https://user-images.githubusercontent.com/85353380/160670959-31d2f0d2-e739-4a80-9107-2a321ca165b4.png)
 
 # Especificações Casos de Uso
+
+### Casos de uso - Cancelar pedido - Visão Cliente
+|                    |                                                                                        |
+| ------------------ | -------------------------------------------------------------------------------------- |
+| Identificador      | CDU001                                                                                 |
+| Nome               | Cancela pedido                                                                         |
+| Atores             | Cliente                                                                                |
+| Sumário            | Caso o cliente desista da compra, ele pode cancelar o pedido e ter o valor reembolsado |
+| Complexidade       | Alta                                                                                   |
+| Regras de Negócio  |                                                                                        |
+| Pré-condições      | Devem faltar mais de 7 dias para o evento                                              |
+| Pós-condição       | Forma de pagamento deve reembolsar o valor                                             |
+| Pontos de inclusão | Não há                                                                                 |
+| Ponto de exclusão  | Não há                                                                                 |
+
+
 
 # Protótipo
   
