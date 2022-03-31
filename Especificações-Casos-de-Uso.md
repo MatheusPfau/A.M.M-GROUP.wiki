@@ -81,10 +81,9 @@
 ### Fluxo Alternativo
 
 ### Protótipo - Wireframe 
+<p>Após o vendedor realizar o Cadastro ou Login, seja direcionado a está página</p>
+![Meus Eventos](https://user-images.githubusercontent.com/80272512/161162623-e49c467a-009d-41c9-85ad-6471fb78f02f.png)
 
 
 
-
-![meuseventos 1](https://user-images.githubusercontent.com/80272512/161160167-79eb9bfb-f0f7-4fbe-ade3-6b7605ca2c1c.JPG)
-![meuseventos](https://user-images.githubusercontent.com/80272512/161160178-000f1527-e81b-4aaf-8b33-fab774a161b5.JPG)
 
