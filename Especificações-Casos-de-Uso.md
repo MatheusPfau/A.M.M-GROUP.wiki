@@ -6,7 +6,7 @@
 
 
 # Cancelar Pedido
-> Feito por: Arthur Bernardo Escorcio Hardt
+<h3>Feito por: Arthur Bernardo Escorcio Hardt</h3>
 
 ### Informações
 ![image](https://user-images.githubusercontent.com/85353380/161148567-52b90d3a-3c7c-43de-8ae1-a55983626dd8.png)
