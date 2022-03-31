@@ -1,9 +1,13 @@
 # Plataforma Joy's Festival
 <h3>Layout da Homepage</h3>
 
-
 ![Homepage](https://user-images.githubusercontent.com/80272512/161153906-05b20d97-592d-43e2-aa55-4e8672bc2373.png)
 
+<h3>Login</h3>
+![Login (1)](https://user-images.githubusercontent.com/80272512/161162173-97cdce6f-818f-49cc-8b04-e5b25fc12311.png)
+
+
+<h3>Cadastro</h3>
 
 # Cancelar Pedido
 <h4>Feito por: Arthur Bernardo Escorcio Hardt</h4>
@@ -77,6 +81,9 @@
 ### Fluxo Alternativo
 
 ### Protótipo - Wireframe 
+
+
+
 
 ![meuseventos 1](https://user-images.githubusercontent.com/80272512/161160167-79eb9bfb-f0f7-4fbe-ade3-6b7605ca2c1c.JPG)
 ![meuseventos](https://user-images.githubusercontent.com/80272512/161160178-000f1527-e81b-4aaf-8b33-fab774a161b5.JPG)
