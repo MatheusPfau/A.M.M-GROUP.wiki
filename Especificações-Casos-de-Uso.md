@@ -8,7 +8,6 @@
 
 <h3>Exemplo de layout de Cadastro</h3>
 
-<h3>Cadastro</h3>
 
 # Cancelar Pedido
 <h4>Feito por: Arthur Bernardo Escorcio Hardt</h4>
