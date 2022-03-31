@@ -1,6 +1,8 @@
 # Plataforma Joy's Festival
 <h3>Layout da Homepage</h3>
-![Homepage](https://user-images.githubusercontent.com/80272512/161153465-1b88a119-7b98-46d2-aa2c-fae7c927103c.JPG)
+
+
+![Homepage](https://user-images.githubusercontent.com/80272512/161153906-05b20d97-592d-43e2-aa55-4e8672bc2373.png)
 
 
 # Cancelar Pedido
