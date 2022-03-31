@@ -28,6 +28,32 @@
 ![image](https://user-images.githubusercontent.com/85353380/161151835-376c4dac-7bff-45a4-b93a-975436ea492d.png)
 
 
+# Realizar Pedido
+<h4>Feito por: Manuela de Caria Bertanha</h4>
+
+### Informações
+![Capturar](https://user-images.githubusercontent.com/80272512/161160851-5d3fd962-cb4b-42d9-a858-d2130f3be327.JPG)
+
+
+### Fluxo Principal
+![Capturar](https://user-images.githubusercontent.com/80272512/161161026-282a9b42-52d5-4b64-a50d-ca66940da19a.JPG)
+
+
+### Fluxo Alternativo
+![Capturar](https://user-images.githubusercontent.com/80272512/161161142-5c9dd8d9-17bb-4f8c-a6ca-585596e834e6.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161161220-26011e8f-2051-4c14-aba8-b8bdac8d1099.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161161249-45f4cb2a-8637-460d-bdd2-7b7c9d02d10c.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161161346-6ba16de7-b730-44bc-895b-612bcb61b10f.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161161385-77adf683-ebbb-4f89-ae62-2dd74eb0fe85.JPG)
+
+
+### Fluxo de Exceção
+![Capturar](https://user-images.githubusercontent.com/80272512/161161444-4204041c-b783-482c-ba60-15805633738b.JPG)
+
+
+### Protótipo - Wireframe 
+
+
 # Publicar Eventos
 <h4>Feito por: Matheus Guarnieri Pfau Ferreira</h4>
 
