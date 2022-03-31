@@ -1,5 +1,7 @@
 # Plataforma Joy's Festival
-<h1>Layout da Homepage</h1>
+<h3>Layout da Homepage</h3>
+![Homepage](https://user-images.githubusercontent.com/80272512/161153465-1b88a119-7b98-46d2-aa2c-fae7c927103c.JPG)
+
 
 # Cancelar Pedido
 > Feito por: Arthur Bernardo Escorcio Hardt
