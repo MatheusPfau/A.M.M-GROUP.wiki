@@ -34,6 +34,9 @@
 ### Informações
 ![Capturar](https://user-images.githubusercontent.com/80272512/161160851-5d3fd962-cb4b-42d9-a858-d2130f3be327.JPG)
 
+### Regras de Negócio 
+![Capturar](https://user-images.githubusercontent.com/80272512/161161832-aa50a9c2-eddf-44cf-ba6b-87f5e30a767f.JPG)
+
 
 ### Fluxo Principal
 ![Capturar](https://user-images.githubusercontent.com/80272512/161161026-282a9b42-52d5-4b64-a50d-ca66940da19a.JPG)
