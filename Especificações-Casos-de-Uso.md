@@ -1,3 +1,6 @@
+#Plataforma Joy's Festival
+<h1>Layout da Homepage</h1>
+
 # Cancelar Pedido
 > Feito por: Arthur Bernardo Escorcio Hardt
 
