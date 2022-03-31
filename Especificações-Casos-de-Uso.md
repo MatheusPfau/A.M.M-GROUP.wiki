@@ -17,7 +17,7 @@
 ### Fluxo Alternativo
 ![image](https://user-images.githubusercontent.com/85353380/161152264-f84a8a2f-b562-4de3-b964-fee7881bdca2.png)
 
-### Wireframe - Protótipo 
+### Protótipo - Wireframe 
 ![image](https://user-images.githubusercontent.com/85353380/161151923-2da647ab-a756-4ad3-8866-912e23bacf70.png)
 
 
@@ -44,3 +44,8 @@
 
 
 ### Fluxo Alternativo
+
+### Protótipo - Wireframe 
+![meuseventos](https://user-images.githubusercontent.com/80272512/161159843-7060accc-dfd2-4cfd-b4d5-c44357d229d2.JPG)
+![meuseventos 1](https://user-images.githubusercontent.com/80272512/161159924-90612244-2a1d-49cb-9b16-7f88dc97a33f.JPG)
+
