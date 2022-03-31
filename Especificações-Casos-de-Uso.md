@@ -9,3 +9,11 @@
 
 ### Fluxo Alternativo
 ![image](https://user-images.githubusercontent.com/85353380/161148649-cbd95526-17c1-45de-bb60-e40e3b48a218.png)
+
+### Protipo
+![image](https://user-images.githubusercontent.com/85353380/161151768-629e66b8-1c10-49a7-9405-b226bc4dbd20.png)
+![image](https://user-images.githubusercontent.com/85353380/161151784-48a6b46d-f6f1-4cbd-9450-f93bef25d5a3.png)
+![image](https://user-images.githubusercontent.com/85353380/161151801-efd574eb-7a30-4713-8766-73374fb50495.png)
+![image](https://user-images.githubusercontent.com/85353380/161151819-13c7eeb2-05f9-4b34-9012-6192fe833579.png)
+![image](https://user-images.githubusercontent.com/85353380/161151835-376c4dac-7bff-45a4-b93a-975436ea492d.png)
+
