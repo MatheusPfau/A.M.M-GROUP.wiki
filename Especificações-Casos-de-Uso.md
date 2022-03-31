@@ -39,8 +39,10 @@
 ![Capturar1](https://user-images.githubusercontent.com/80272512/161157451-b1d10771-02d3-4836-a28d-d89650bd794d.JPG)
 
 ### Fluxo Principal
-![Capturar2](https://user-images.githubusercontent.com/80272512/161158694-458f4277-c1a8-4ba9-9567-dac9dd746076.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161160421-59326442-8852-45e0-8b65-e76e30f45651.JPG)
+
 ![Capturar2 1](https://user-images.githubusercontent.com/80272512/161158698-6112ca90-3658-4689-bcb5-8cb2420b0e5b.JPG)
+
 
 
 ### Fluxo Alternativo
