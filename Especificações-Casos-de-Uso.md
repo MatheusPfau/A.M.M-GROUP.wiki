@@ -46,6 +46,7 @@
 ### Fluxo Alternativo
 
 ### Protótipo - Wireframe 
-![meuseventos](https://user-images.githubusercontent.com/80272512/161159843-7060accc-dfd2-4cfd-b4d5-c44357d229d2.JPG)
-![meuseventos 1](https://user-images.githubusercontent.com/80272512/161159924-90612244-2a1d-49cb-9b16-7f88dc97a33f.JPG)
+
+![meuseventos 1](https://user-images.githubusercontent.com/80272512/161160167-79eb9bfb-f0f7-4fbe-ade3-6b7605ca2c1c.JPG)
+![meuseventos](https://user-images.githubusercontent.com/80272512/161160178-000f1527-e81b-4aaf-8b33-fab774a161b5.JPG)
 
