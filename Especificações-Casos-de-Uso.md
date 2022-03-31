@@ -65,14 +65,16 @@
 <h4>Feito por: Matheus Guarnieri Pfau Ferreira</h4>
 
 ### Informações
+![Capturar](https://user-images.githubusercontent.com/80272512/161166412-76ae95ee-e4a4-4857-ae6d-3f00b2a00caf.JPG)
 
-![Capturar](https://user-images.githubusercontent.com/80272512/161157325-3e406638-d940-4419-9a48-5b5f48ae6932.JPG)
+
 
 ### Regras de Negócio 
 ![Capturar1](https://user-images.githubusercontent.com/80272512/161157451-b1d10771-02d3-4836-a28d-d89650bd794d.JPG)
 
 ### Fluxo Principal
-![Capturar](https://user-images.githubusercontent.com/80272512/161160421-59326442-8852-45e0-8b65-e76e30f45651.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161166475-2920bada-340e-4bcb-8c68-a3a39ef372df.JPG)
+
 
 ![Capturar2 1](https://user-images.githubusercontent.com/80272512/161158698-6112ca90-3658-4689-bcb5-8cb2420b0e5b.JPG)
 
