@@ -1,12 +1,12 @@
 # Plataforma Joy's Festival
-<h3>Layout da Homepage</h3>
+<h3>Homepage</h3>
 
 ![Homepage](https://user-images.githubusercontent.com/80272512/161153906-05b20d97-592d-43e2-aa55-4e8672bc2373.png)
 
-<h3>Exemplo de layout de Login</h3>
+<h3>Login</h3>
 ![Login](https://user-images.githubusercontent.com/80272512/161162232-01c1273c-29e1-42b1-b07a-75c033e7c7c2.png)
 
-<h3>Exemplo de layout de Cadastro</h3>
+<h3>Cadastro</h3>
 
 
 # Cancelar Pedido
