@@ -17,7 +17,7 @@
 ### Fluxo Alternativo
 ![image](https://user-images.githubusercontent.com/85353380/161152264-f84a8a2f-b562-4de3-b964-fee7881bdca2.png)
 
-### Protipo
+### Wireframe - Protótipo 
 ![image](https://user-images.githubusercontent.com/85353380/161151923-2da647ab-a756-4ad3-8866-912e23bacf70.png)
 
 
