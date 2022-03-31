@@ -33,7 +33,14 @@
 
 ### Informações
 
-### Fluxo Principal
+![Capturar](https://user-images.githubusercontent.com/80272512/161157325-3e406638-d940-4419-9a48-5b5f48ae6932.JPG)
 
+### Regras de Negócio 
+![Capturar1](https://user-images.githubusercontent.com/80272512/161157451-b1d10771-02d3-4836-a28d-d89650bd794d.JPG)
+
+### Fluxo Principal
+![Capturar2](https://user-images.githubusercontent.com/80272512/161157788-3779bfa8-23e1-440b-b22c-91428466eba1.JPG)
+
+![Capturar2 1](https://user-images.githubusercontent.com/80272512/161157817-20f797d3-7415-4413-87e4-5be1826a302a.JPG)
 
 ### Fluxo Alternativo
