@@ -87,7 +87,10 @@
 ### Protótipo - Wireframe 
 <p>Após o vendedor realizar o Cadastro ou Login na plataforma, ele será direcionado para as páginas seguintes</p>
 
-![Capturar](https://user-images.githubusercontent.com/80272512/161169350-cf38bfa7-32f5-4dcd-be35-a46250c7012b.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161169409-01319cd0-0e2a-4693-9299-51e2de026f4e.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161169471-2ac332fa-fdf9-4802-a6bc-78c51bbf348d.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161169511-8cd07f25-e0e9-4611-9ee9-9a2d7dbd262c.JPG)
+
 
 
 
