@@ -4,9 +4,10 @@
 ![Homepage](https://user-images.githubusercontent.com/80272512/161153906-05b20d97-592d-43e2-aa55-4e8672bc2373.png)
 
 <h3>Login</h3>
-![Login](https://user-images.githubusercontent.com/80272512/161162232-01c1273c-29e1-42b1-b07a-75c033e7c7c2.png)
+![Capturar](https://user-images.githubusercontent.com/80272512/161169637-40b92575-210e-4332-99fc-fa7cdb9f19b4.JPG)
 
 <h3>Cadastro</h3>
+![Capturar](https://user-images.githubusercontent.com/80272512/161169832-19e12864-2b5a-4146-b782-26a7ca12d70c.JPG)
 
 
 # Cancelar Pedido
