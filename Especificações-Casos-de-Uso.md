@@ -79,10 +79,9 @@
 ![Capturar](https://user-images.githubusercontent.com/80272512/161169093-91144991-fcde-43ab-ab94-84aaafcf34b5.JPG)
 
 
-
-
-
 ### Fluxo Alternativo
+![Capturar](https://user-images.githubusercontent.com/80272512/161172404-99ca90d1-4687-40bf-a98e-b82d7ee54361.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/161172449-9b096745-2fb8-4a34-bf50-c4c01490f8f8.JPG)
 
 
 ### Protótipo - Wireframe 
