@@ -11,7 +11,7 @@
 
 
 # Cancelar Pedido
-<h4>Feito por: Arthur Bernardo Escorcio Hardt</h4>
+<h2>Feito por: Arthur Bernardo Escorcio Hardt</h2>
 
 ### Informações
 ![image](https://user-images.githubusercontent.com/85353380/161148567-52b90d3a-3c7c-43de-8ae1-a55983626dd8.png)
@@ -34,7 +34,7 @@
 
 
 # Realizar Pedido
-<h4>Feito por: Manuela de Caria Bertanha</h4>
+<h2>Feito por: Manuela de Caria Bertanha</h2>
 
 ### Informações
 ![Capturar](https://user-images.githubusercontent.com/80272512/161160851-5d3fd962-cb4b-42d9-a858-d2130f3be327.JPG)
@@ -63,7 +63,7 @@
 
 
 # Publicar Eventos
-<h4>Feito por: Matheus Guarnieri Pfau Ferreira</h4>
+<h2>Feito por: Matheus Guarnieri Pfau Ferreira</h2>
 
 ### Informações
 ![Capturar](https://user-images.githubusercontent.com/80272512/161166412-76ae95ee-e4a4-4857-ae6d-3f00b2a00caf.JPG)
