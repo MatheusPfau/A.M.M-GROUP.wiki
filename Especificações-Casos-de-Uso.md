@@ -1,5 +1,5 @@
 # Plataforma Joy's Festival
-<h3>Homepage</h3>
+## Homepage
 
 ![Homepage](https://user-images.githubusercontent.com/80272512/161153906-05b20d97-592d-43e2-aa55-4e8672bc2373.png)
 
