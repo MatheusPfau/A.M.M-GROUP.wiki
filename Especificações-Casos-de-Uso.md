@@ -85,8 +85,9 @@
 
 
 ### Protótipo - Wireframe 
-<p>Após o vendedor realizar o Cadastro ou Login, seja direcionado a está página</p>
-![Meus Eventos](https://user-images.githubusercontent.com/80272512/161162623-e49c467a-009d-41c9-85ad-6471fb78f02f.png)
+<p>Após o vendedor realizar o Cadastro ou Login na plataforma, ele será direcionado para as páginas seguintes</p>
+![Meus Eventos 6](https://user-images.githubusercontent.com/80272512/161169285-209a950f-0fe6-4e3b-87d5-2ecb48f3268d.png)
+
 
 
 
