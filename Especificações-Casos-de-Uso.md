@@ -75,8 +75,9 @@
 ### Fluxo Principal
 ![Capturar](https://user-images.githubusercontent.com/80272512/161166475-2920bada-340e-4bcb-8c68-a3a39ef372df.JPG)
 
+![Capturar](https://user-images.githubusercontent.com/80272512/161169093-91144991-fcde-43ab-ab94-84aaafcf34b5.JPG)
 
-![Capturar2 1](https://user-images.githubusercontent.com/80272512/161158698-6112ca90-3658-4689-bcb5-8cb2420b0e5b.JPG)
+
 
 
 
