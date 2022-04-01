@@ -7,7 +7,7 @@
 ![Capturar](https://user-images.githubusercontent.com/80272512/161169637-40b92575-210e-4332-99fc-fa7cdb9f19b4.JPG)
 
 <h3>Cadastro</h3>
-![Capturar](https://user-images.githubusercontent.com/80272512/161169832-19e12864-2b5a-4146-b782-26a7ca12d70c.JPG)
+![Cadastro](https://user-images.githubusercontent.com/80272512/161173531-4ac1104e-bf42-4f36-8af2-529f20a74831.jpg)
 
 
 # Cancelar Pedido
