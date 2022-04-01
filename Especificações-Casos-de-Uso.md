@@ -60,6 +60,7 @@
 
 
 ### Protótipo - Wireframe 
+![Capturar](https://user-images.githubusercontent.com/80272512/161173023-5da968df-ec9c-44b2-9172-78c623131c7f.JPG)
 
 
 # Publicar Eventos
@@ -85,7 +86,7 @@
 
 
 ### Protótipo - Wireframe 
-<p>Após o vendedor realizar o Cadastro ou Login na plataforma, ele será direcionado para as páginas seguintes: </p>
+<p>Após realização do Cadastro ou Login na plataforma pelo Vendedor, será direcionado para as páginas seguintes: </p>
 
 ![Capturar](https://user-images.githubusercontent.com/80272512/161169409-01319cd0-0e2a-4693-9299-51e2de026f4e.JPG)
 ![Capturar](https://user-images.githubusercontent.com/80272512/161169471-2ac332fa-fdf9-4802-a6bc-78c51bbf348d.JPG)
