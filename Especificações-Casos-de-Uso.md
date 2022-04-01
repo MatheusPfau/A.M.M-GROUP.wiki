@@ -8,7 +8,7 @@
 
 
 ## Cadastro
-![Capturar](https://user-images.githubusercontent.com/80272512/161169637-40b92575-210e-4332-99fc-fa7cdb9f19b4.JPG)
+![Cadastro](https://user-images.githubusercontent.com/80272512/161179787-6beafcfd-11d9-4330-aa7d-c00b0111e129.jpg)
 
 # Especificações dos Casos de Uso
 # Cancelar Pedido
