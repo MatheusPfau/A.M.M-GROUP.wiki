@@ -15,10 +15,10 @@
 <h2>Feito por: Arthur Bernardo Escorcio Hardt</h2>
 
 ### Informações
-![image](https://user-images.githubusercontent.com/85353380/161148567-52b90d3a-3c7c-43de-8ae1-a55983626dd8.png)
+![image](https://user-images.githubusercontent.com/85353380/161181497-ee1a09f2-6282-4c2a-88b1-093c0ffa2583.png)
 
 ### Fluxo Principal
-![image](https://user-images.githubusercontent.com/85353380/161152227-02a54f22-8e8c-4ba3-8698-3617e10ee492.png)
+![image](https://user-images.githubusercontent.com/85353380/161181532-57d5a3a1-ae48-4ec3-ad61-94f39b15cb3b.png)
 
 ### Fluxo Alternativo
 ![image](https://user-images.githubusercontent.com/85353380/161152264-f84a8a2f-b562-4de3-b964-fee7881bdca2.png)
