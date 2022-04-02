@@ -99,7 +99,7 @@
 ### Protótipo - Wireframe 
 <p>Após realização do Cadastro ou Login na plataforma pelo Vendedor, será direcionado para as páginas seguintes: </p>
 
-![Meus Eventos](https://user-images.githubusercontent.com/80272512/161403861-bed87621-141f-4f6e-a827-03b3070baeb9.jpg)
+![Meus Eventos Final](https://user-images.githubusercontent.com/80272512/161404613-a8167b5b-ad96-479d-b0d3-09be2186301b.jpg)
 ![Criar Evento 02](https://user-images.githubusercontent.com/80272512/161403890-5acd79c3-285c-4fe0-b54a-e36449a0e841.jpg)
 ![Criar Evento 03 (1)](https://user-images.githubusercontent.com/80272512/161404530-34e0d5af-db8a-4348-8827-841bccaa31b1.jpg)
 
