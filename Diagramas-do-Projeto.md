@@ -4,7 +4,7 @@
 <br>
 <p2>Para melhor visualização, clique aqui :point_down:</p2>
 <br>
-https://user-images.githubusercontent.com/80272512/160682897-1f555ba7-dfa8-428b-86d4-ec4f265562c3.png
+https://user-images.githubusercontent.com/80272512/161403562-796937fb-dedc-4da6-945b-2c4ff68814d9.png
 
 ## Diagramas de Atividades
 <p1>Cenário de Negociação de Ingressos</p1>
