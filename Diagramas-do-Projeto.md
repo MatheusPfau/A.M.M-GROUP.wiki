@@ -1,5 +1,6 @@
 ## Diagrama de Classes de Domínio
-![Diagrama de Domínio Final (1)](https://user-images.githubusercontent.com/80272512/160684302-59c451cb-751d-4e6e-a2e9-de94511fec64.png)
+![Diagrama de Domínio Final vf](https://user-images.githubusercontent.com/80272512/161403562-796937fb-dedc-4da6-945b-2c4ff68814d9.png)
+
 <br>
 <p2>Para melhor visualização, clique aqui :point_down:</p2>
 <br>
