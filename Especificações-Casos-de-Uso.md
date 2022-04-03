@@ -68,7 +68,8 @@
 
 ![Meus Eventos (3)](https://user-images.githubusercontent.com/80272512/161428394-6e7bbec0-c8ad-4592-a8e1-cda40aa646f5.jpg)
 
-![Meus Eventos (3)](https://user-images.githubusercontent.com/80272512/161428432-7456de0c-80c5-4f2e-ac77-15f51a62821a.jpg)
+![Meus Eventos (5)](https://user-images.githubusercontent.com/80272512/161428472-8cae09d3-70bd-472a-8494-19c5a0461423.jpg)
+
 
 
 ![Meus Eventos](https://user-images.githubusercontent.com/80272512/161403748-b3d5cd56-1e49-4268-8f56-acea1df9f900.png)
