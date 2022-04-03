@@ -66,7 +66,8 @@
 
 ### Protótipo - Wireframe 
 
-![Meus Eventos (1)](https://user-images.githubusercontent.com/80272512/161410251-a0724647-49fb-420f-922d-9e0b020a584c.jpg)
+![Meus Eventos (3)](https://user-images.githubusercontent.com/80272512/161428394-6e7bbec0-c8ad-4592-a8e1-cda40aa646f5.jpg)
+
 ![Meus Eventos (2)](https://user-images.githubusercontent.com/80272512/161410253-6792df52-bea9-44cc-af5a-268f678cc9e8.jpg)
 
 
