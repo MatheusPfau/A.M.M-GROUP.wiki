@@ -65,8 +65,11 @@
 
 
 ### Protótipo - Wireframe 
-![Meus Eventos](https://user-images.githubusercontent.com/80272512/161403610-7439efec-4be5-48ff-bf99-1ade6ca548fb.png)
-![Meus Eventos (1)](https://user-images.githubusercontent.com/80272512/161403656-771631ec-bcd2-40bc-8a0a-0e400af25db5.png)
+
+![Meus Eventos (1)](https://user-images.githubusercontent.com/80272512/161410251-a0724647-49fb-420f-922d-9e0b020a584c.jpg)
+![Meus Eventos (2)](https://user-images.githubusercontent.com/80272512/161410253-6792df52-bea9-44cc-af5a-268f678cc9e8.jpg)
+
+
 ![Meus Eventos](https://user-images.githubusercontent.com/80272512/161403748-b3d5cd56-1e49-4268-8f56-acea1df9f900.png)
 ![Meus Eventos (3)](https://user-images.githubusercontent.com/80272512/161403666-93f14dcf-34e6-4304-af71-e6d5aff25ca8.png)
 ![Meus Eventos (4)](https://user-images.githubusercontent.com/80272512/161403669-40163bfb-a3ae-430f-87fd-55a73f6273d1.png)
