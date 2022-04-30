@@ -5,7 +5,7 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 <h2>Publicar Eventos - Matheus Guarnieri Pfau Ferreira</h2>
 
 ### Informações
-![Capturar](https://user-images.githubusercontent.com/80272512/161166412-76ae95ee-e4a4-4857-ae6d-3f00b2a00caf.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/166123990-f4dcee1e-837a-4cbf-b752-62731730d6ae.JPG)
 
 
 
@@ -13,14 +13,14 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 ![Capturar1](https://user-images.githubusercontent.com/80272512/161157451-b1d10771-02d3-4836-a28d-d89650bd794d.JPG)
 
 ### Fluxo Principal
-![Capturar](https://user-images.githubusercontent.com/80272512/161166475-2920bada-340e-4bcb-8c68-a3a39ef372df.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/166124010-47143d50-959f-44c3-8ed4-0776723a8993.JPG)
+![Capturar1](https://user-images.githubusercontent.com/80272512/166124023-bc9d2a52-e84d-4b4b-98ca-914602919bb4.JPG)
 
-![Capturar](https://user-images.githubusercontent.com/80272512/161169093-91144991-fcde-43ab-ab94-84aaafcf34b5.JPG)
 
 
 ### Fluxo Alternativo
-![Capturar](https://user-images.githubusercontent.com/80272512/161172404-99ca90d1-4687-40bf-a98e-b82d7ee54361.JPG)
-![Capturar](https://user-images.githubusercontent.com/80272512/161404959-beabce3c-b96a-4e98-9b79-b4dc97f9f7ee.JPG)
+![Capturar3](https://user-images.githubusercontent.com/80272512/166124052-233257f2-ed2e-4886-b3e0-1ec9998ca83a.JPG)
+
 
 
 
