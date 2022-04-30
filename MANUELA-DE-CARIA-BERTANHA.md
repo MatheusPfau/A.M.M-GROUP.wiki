@@ -6,26 +6,29 @@ Olá, me chamo Manuela Bertanha e sou estudante de Sistemas de Informação, na 
 
 
 ### Informações
-![Capturar](https://user-images.githubusercontent.com/80272512/161160851-5d3fd962-cb4b-42d9-a858-d2130f3be327.JPG)
+![Capturar4](https://user-images.githubusercontent.com/80272512/166124114-37fa0049-e6a6-47e4-90a3-44dbe9fa617a.JPG)
+
 
 ### Regras de Negócio 
-![Capturar](https://user-images.githubusercontent.com/80272512/161161832-aa50a9c2-eddf-44cf-ba6b-87f5e30a767f.JPG)
+![Capturar6](https://user-images.githubusercontent.com/80272512/166124201-f307c1b7-0fa6-4357-8f52-f0f951ba8edd.JPG)
+
 
 
 ### Fluxo Principal
-![Capturar](https://user-images.githubusercontent.com/80272512/161161026-282a9b42-52d5-4b64-a50d-ca66940da19a.JPG)
+![Capturar5](https://user-images.githubusercontent.com/80272512/166124130-f0df072a-fc36-420d-a60f-dda0bd2b2199.JPG)
 
 
 ### Fluxo Alternativo
-![Capturar](https://user-images.githubusercontent.com/80272512/161161142-5c9dd8d9-17bb-4f8c-a6ca-585596e834e6.JPG)
-![Capturar](https://user-images.githubusercontent.com/80272512/161161220-26011e8f-2051-4c14-aba8-b8bdac8d1099.JPG)
-![Capturar](https://user-images.githubusercontent.com/80272512/161161249-45f4cb2a-8637-460d-bdd2-7b7c9d02d10c.JPG)
-![Capturar](https://user-images.githubusercontent.com/80272512/161161346-6ba16de7-b730-44bc-895b-612bcb61b10f.JPG)
-![Capturar](https://user-images.githubusercontent.com/80272512/161161385-77adf683-ebbb-4f89-ae62-2dd74eb0fe85.JPG)
+![Capturar](https://user-images.githubusercontent.com/80272512/166124160-a8bb984d-da2e-4c8b-9aa2-32b26e233e0e.JPG)
+![Capturar1](https://user-images.githubusercontent.com/80272512/166124171-1c621466-43b9-4723-9ca3-19565563f363.JPG)
+![Capturar3](https://user-images.githubusercontent.com/80272512/166124177-f236ce76-04f3-468e-aec1-8ded69adadc8.JPG)
+![Capturar4](https://user-images.githubusercontent.com/80272512/166124184-609886e5-276b-4efb-8ba4-7e2ef2f0817d.JPG)
+
 
 
 ### Fluxo de Exceção
-![Capturar](https://user-images.githubusercontent.com/80272512/161161444-4204041c-b783-482c-ba60-15805633738b.JPG)
+![Capturar5](https://user-images.githubusercontent.com/80272512/166124193-507d042c-2d8f-4d79-bb12-e3c47e6955d7.JPG)
+
 
 
 # Protótipo - Wireframe 
