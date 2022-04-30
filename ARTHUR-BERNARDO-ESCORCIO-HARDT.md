@@ -25,3 +25,8 @@ Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Pres
 ![image](https://user-images.githubusercontent.com/85353380/161151801-efd574eb-7a30-4713-8766-73374fb50495.png)
 ![image](https://user-images.githubusercontent.com/85353380/161184101-1ea855f7-743f-41e4-ac77-f254848d1daf.png)
 ![image](https://user-images.githubusercontent.com/85353380/161151835-376c4dac-7bff-45a4-b93a-975436ea492d.png)
+
+# Diagrama de Sequência 
+![image](https://user-images.githubusercontent.com/85353380/166116329-1b5e8a89-69f5-4ed7-8277-0b88ae3d6fc3.png)
+
+[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/Cancelar%20Pedido.pdf)
