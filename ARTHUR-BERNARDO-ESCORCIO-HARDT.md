@@ -1,7 +1,8 @@
+# Apresentação Pessoal 
 Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Presbiteriana Mackenzie. Atualmente estou estagiando na área de Segurança da Informação, com Softwares de segurança da IBM. Apaixonado por tecnologia desde criança, o que me permitiu ter maior facilidade para o aprendizado de software, hardware e outras coisas relacionadas a tecnologia.
 
-# Cancelar Pedido
-<h2>Feito por: Arthur Bernardo Escorcio Hardt</h2>
+# Especificação do Caso de Uso
+<h2>Cancela Pedido - Arthur Bernardo Escorcio Hardt</h2>
 
 ### Informações
 ![image](https://user-images.githubusercontent.com/85353380/161181497-ee1a09f2-6282-4c2a-88b1-093c0ffa2583.png)
