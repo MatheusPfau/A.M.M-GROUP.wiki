@@ -30,4 +30,9 @@ https://user-images.githubusercontent.com/80272512/160688863-8f25ba8c-b50f-479d-
 https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-9d26-2b9ca781fb20.png
 
 
+# Diagrama de Sequência 
+## Cancela Pedido - Arthur Bernardo Escorcio Hardt
+![image](https://user-images.githubusercontent.com/85353380/166116329-1b5e8a89-69f5-4ed7-8277-0b88ae3d6fc3.png)
+
+[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/Cancelar%20Pedido.pdf)
 
