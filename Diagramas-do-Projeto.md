@@ -36,3 +36,9 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 [Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/Cancelar%20Pedido.pdf)
 
+
+### Realizar Pedido - Manuela de Caria Bertanha
+
+### Publicar Eventos - Matheus Guarnieri Pfau Ferreira
+
+
