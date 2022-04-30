@@ -40,3 +40,5 @@ Olá, me chamo Manuela Bertanha e sou estudante de Sistemas de Informação, na 
 ![Meus Eventos (3)](https://user-images.githubusercontent.com/80272512/161403666-93f14dcf-34e6-4304-af71-e6d5aff25ca8.png)
 ![Meus Eventos (4)](https://user-images.githubusercontent.com/80272512/161403669-40163bfb-a3ae-430f-87fd-55a73f6273d1.png)
 ![Meus Eventos (5)](https://user-images.githubusercontent.com/80272512/161403676-bfff5b07-22da-4655-b97a-26055f08b968.png)
+
+# Diagrama de Sequência
