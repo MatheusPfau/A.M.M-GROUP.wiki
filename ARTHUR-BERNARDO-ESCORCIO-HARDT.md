@@ -17,7 +17,7 @@ Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Pres
 ![image](https://user-images.githubusercontent.com/85353380/161183829-b8106132-e554-49dd-8899-758793ef1740.png)
 ![image](https://user-images.githubusercontent.com/85353380/161183837-7528007a-13f3-43ab-bbaa-e4afb2cfe2a3.png)
 
-### Protótipo - Wireframe 
+# Protótipo - Wireframe 
 ![image](https://user-images.githubusercontent.com/85353380/161151923-2da647ab-a756-4ad3-8866-912e23bacf70.png)
 
 ![image](https://user-images.githubusercontent.com/85353380/161151768-629e66b8-1c10-49a7-9405-b226bc4dbd20.png)
