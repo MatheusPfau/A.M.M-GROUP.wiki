@@ -24,7 +24,7 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 
 
 
-### Protótipo - Wireframe 
+# Protótipo - Wireframe 
 <p>Após realização do Cadastro ou Login na plataforma pelo Vendedor, será direcionado para as páginas seguintes: </p>
 
 ![Meus Eventos Final](https://user-images.githubusercontent.com/80272512/161404613-a8167b5b-ad96-479d-b0d3-09be2186301b.jpg)
