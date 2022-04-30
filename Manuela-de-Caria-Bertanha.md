@@ -28,7 +28,7 @@ Olá, me chamo Manuela Bertanha e sou estudante de Sistemas de Informação, na 
 ![Capturar](https://user-images.githubusercontent.com/80272512/161161444-4204041c-b783-482c-ba60-15805633738b.JPG)
 
 
-### Protótipo - Wireframe 
+# Protótipo - Wireframe 
 
 ![Meus Eventos (3)](https://user-images.githubusercontent.com/80272512/161428394-6e7bbec0-c8ad-4592-a8e1-cda40aa646f5.jpg)
 
