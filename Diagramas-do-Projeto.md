@@ -29,5 +29,10 @@ https://user-images.githubusercontent.com/80272512/160688863-8f25ba8c-b50f-479d-
 <br> 
 https://user-images.githubusercontent.com/80272512/160704749-28f7a6b6-31ff-4c04-b101-f77c5524284b.png
 
+## Diagramas de Sequência
+
+### Caso de Uso: Cancelar Pedido
+
+![image](https://user-images.githubusercontent.com/85353380/166116329-1b5e8a89-69f5-4ed7-8277-0b88ae3d6fc3.png)
 
 
