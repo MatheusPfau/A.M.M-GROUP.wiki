@@ -33,5 +33,6 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 
 # Diagrama de Sequência
 
-![Sequencial 01](https://user-images.githubusercontent.com/80272512/166127604-bd3e0d2b-b1b1-4d5f-a277-d11312bf04b1.png)
+![Sequência_Mat](https://user-images.githubusercontent.com/80272512/166128849-b93bae40-2d2c-49c8-aac9-ef462206d6b7.png)
+
 
