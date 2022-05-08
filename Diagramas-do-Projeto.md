@@ -42,6 +42,8 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 ### Publicar Eventos - Matheus Guarnieri Pfau Ferreira
 
 ![Sequência_Mat](https://user-images.githubusercontent.com/80272512/166128849-b93bae40-2d2c-49c8-aac9-ef462206d6b7.png)
+![SEQUENCIA Final 08-05](https://user-images.githubusercontent.com/80272512/167319969-0b7ccad7-e839-44cb-a496-4bdfa02eef06.png)
+
 
 
 ## Diagrama de Classes de Projeto
