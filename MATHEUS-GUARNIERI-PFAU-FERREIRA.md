@@ -34,6 +34,8 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 # Diagrama de Sequência
 
 ![Sequência_Mat](https://user-images.githubusercontent.com/80272512/166128849-b93bae40-2d2c-49c8-aac9-ef462206d6b7.png)
+![SEQUENCIA Final 08-05](https://user-images.githubusercontent.com/80272512/167319946-80f1c3cd-29a4-4313-a1e3-e3a9961d7748.png)
+
 
 # Diagrama de Classe de Projeto
 
