@@ -35,4 +35,6 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 
 ![Sequência_Mat](https://user-images.githubusercontent.com/80272512/166128849-b93bae40-2d2c-49c8-aac9-ef462206d6b7.png)
 
+# Diagrama de Classe de Projeto
+
 
