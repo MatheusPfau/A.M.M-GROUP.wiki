@@ -43,3 +43,15 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 ![Sequência_Mat](https://user-images.githubusercontent.com/80272512/166128849-b93bae40-2d2c-49c8-aac9-ef462206d6b7.png)
 
+
+## Diagrama de Classes de Projeto
+### Cancela Pedido - Arthur Bernardo Escorcio Hardt
+![Diagrama de Projeto](https://user-images.githubusercontent.com/85353380/167317517-b0072949-08ca-429a-a13a-9b2d06848fdf.png)
+
+[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/Classes%20de%20Projeto%20-%20AH.pdf)
+
+
+### Realizar Pedido - Manuela de Caria Bertanha
+
+
+### Publicar Eventos - Matheus Guarnieri Pfau Ferreira
