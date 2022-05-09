@@ -37,7 +37,10 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 
 ### Realizar Pedido - Manuela de Caria Bertanha
-![Diagrama_Sequência drawio](https://user-images.githubusercontent.com/80272512/166126715-d2d3779b-14a5-4f14-9379-15011ef47ee0.png)
+![Diagrama_Sequência_Final_Manuela](https://user-images.githubusercontent.com/80272512/167321999-a00d6b2b-3429-4a30-ad1a-3105bce61e02.png)
+
+
+
 
 ### Publicar Eventos - Matheus Guarnieri Pfau Ferreira
 
