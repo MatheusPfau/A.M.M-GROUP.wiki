@@ -54,8 +54,8 @@ Olá, me chamo Manuela Bertanha e sou estudante de Sistemas de Informação, na 
 
 # Diagrama de Classe de Projeto
 
-![Diagrama de Projeto Manuela](https://user-images.githubusercontent.com/80272512/167326702-bae77e06-edcf-4779-999f-4991f377769b.png)
 
 
+![Diagrama_Classe_Projeto](https://user-images.githubusercontent.com/80272512/170558903-71509172-02f6-4ef3-989d-f6edbfe356d3.jpg)
 
 
