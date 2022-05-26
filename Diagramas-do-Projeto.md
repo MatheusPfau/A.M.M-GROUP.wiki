@@ -28,9 +28,10 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 ## Diagrama de Sequência 
 ### Cancela Pedido - Arthur Bernardo Escorcio Hardt
-![image](https://user-images.githubusercontent.com/85353380/166116329-1b5e8a89-69f5-4ed7-8277-0b88ae3d6fc3.png)
 
-[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/Cancelar%20Pedido.pdf)
+![Blank diagram](https://user-images.githubusercontent.com/85353380/170535550-505effd4-b05b-40f0-9b5b-9d17ab4002f8.png)
+
+[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/AH%20Sequencia.pdf)
 
 
 ### Realizar Pedido - Manuela de Caria Bertanha
@@ -48,9 +49,9 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 ## Diagrama de Classes de Projeto
 ### Cancela Pedido - Arthur Bernardo Escorcio Hardt
-![Diagrama de Projeto](https://user-images.githubusercontent.com/85353380/167317517-b0072949-08ca-429a-a13a-9b2d06848fdf.png)
+![image](https://user-images.githubusercontent.com/85353380/170537139-5df904f2-638e-4ccc-9b3f-94c6bb85f167.png)
 
-[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/Classes%20de%20Projeto%20-%20AH.pdf)
+[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/AH.pdf)
 
 
 ### Realizar Pedido - Manuela de Caria Bertanha
