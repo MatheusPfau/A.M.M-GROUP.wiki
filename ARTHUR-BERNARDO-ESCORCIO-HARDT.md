@@ -32,7 +32,7 @@ Meu nome é Arthur Bernardo, curso Sistemas de Informação na Universidade Pres
 [Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/AH%20Sequencia.pdf)
 
 # Classes de Projeto
-![Diagrama de Projeto](https://user-images.githubusercontent.com/85353380/167317517-b0072949-08ca-429a-a13a-9b2d06848fdf.png)
+![image](https://user-images.githubusercontent.com/85353380/170537139-5df904f2-638e-4ccc-9b3f-94c6bb85f167.png)
 
-[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/Classes%20de%20Projeto%20-%20AH.pdf)
+[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/AH.pdf)
 
