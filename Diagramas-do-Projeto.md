@@ -35,8 +35,9 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 
 ### Realizar Pedido - Manuela de Caria Bertanha
-![Diagrama_Sequência_Final_Manuela](https://user-images.githubusercontent.com/80272512/167326800-bb0e3929-7133-4158-9c8e-92997ff633b3.png)
 
+
+![Diagrama_Sequência_Final](https://user-images.githubusercontent.com/80272512/170551507-6b103a6c-4675-4e64-b1c8-82d702c3063d.jpg)
 
 
 
