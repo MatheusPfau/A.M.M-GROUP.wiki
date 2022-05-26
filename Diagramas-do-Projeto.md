@@ -31,7 +31,6 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 ![Blank diagram](https://user-images.githubusercontent.com/85353380/170535550-505effd4-b05b-40f0-9b5b-9d17ab4002f8.png)
 
-[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/AH%20Sequencia.pdf)
 
 
 ### Realizar Pedido - Manuela de Caria Bertanha
@@ -44,7 +43,8 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 ### Publicar Eventos - Matheus Guarnieri Pfau Ferreira
 
-![SEQUENCIA Final 08-05](https://user-images.githubusercontent.com/80272512/167319969-0b7ccad7-e839-44cb-a496-4bdfa02eef06.png)
+![Diagrama de Sequencia](https://user-images.githubusercontent.com/80272512/170588466-bba41d28-0559-4fb3-b0b7-c4b6902a9ba9.jpg)
+
 
 
 
