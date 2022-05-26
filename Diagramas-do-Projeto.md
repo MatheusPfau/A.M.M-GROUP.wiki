@@ -1,11 +1,6 @@
 ## Diagrama de Classes de Domínio
 ![Diagrama de Domínio Final](https://user-images.githubusercontent.com/80272512/170549440-2bff708e-b9f5-40b1-8d26-9a55d248c1e5.png)
 
-<br>
-<p2>Para melhor visualização, clique aqui :point_down:</p2>
-<br>
-https://user-images.githubusercontent.com/80272512/166126754-8cf06177-2590-4a10-b577-a5ccbd748043.png
-
 ## Diagramas de Atividades
 <p1>Cenário de Negociação de Ingressos</p1>
 ![esse](https://user-images.githubusercontent.com/80272512/160699910-d75df1e2-359a-413e-a6e0-cc115d19f6c6.png)
