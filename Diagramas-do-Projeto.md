@@ -52,7 +52,6 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 ### Cancela Pedido - Arthur Bernardo Escorcio Hardt
 ![image](https://user-images.githubusercontent.com/85353380/170537139-5df904f2-638e-4ccc-9b3f-94c6bb85f167.png)
 
-[Clique aqui para vizualizar o diagrama em PDF](https://github.com/MatheusPfau/A.M.M-GROUP/blob/main/AH.pdf)
 
 
 ### Realizar Pedido - Manuela de Caria Bertanha
@@ -64,7 +63,8 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 ### Publicar Eventos - Matheus Guarnieri Pfau Ferreira
 
-![DIAGRAMA DE CLASSE DE PROJETO](https://user-images.githubusercontent.com/80272512/167320320-65a2106b-0bb5-43f6-81fd-a6dfd17b2568.png)
+![Classe de Projeto](https://user-images.githubusercontent.com/80272512/170594467-eafe58e1-65c9-4d4d-addb-1f32a1964f4f.jpg)
+
 
 
 ## Diagrama de Camadas
