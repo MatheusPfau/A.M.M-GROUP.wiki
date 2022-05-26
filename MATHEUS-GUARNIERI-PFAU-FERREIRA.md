@@ -32,12 +32,13 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 ![Criar Evento 03 (1)](https://user-images.githubusercontent.com/80272512/161404530-34e0d5af-db8a-4348-8827-841bccaa31b1.jpg)
 
 # Diagrama de Sequência
+![Diagrama de Sequencia](https://user-images.githubusercontent.com/80272512/170588385-621f72f0-03a2-42b9-9fa5-ebb8d05d764c.jpg)
 
-![SEQUENCIA Final 08-05](https://user-images.githubusercontent.com/80272512/167319946-80f1c3cd-29a4-4313-a1e3-e3a9961d7748.png)
+
 
 
 # Diagrama de Classe de Projeto
-![DIAGRAMA DE CLASSE DE PROJETO](https://user-images.githubusercontent.com/80272512/167320343-ca579c7a-a106-4ae0-90bc-f4374e2efe0d.png)
+
 
 
 
