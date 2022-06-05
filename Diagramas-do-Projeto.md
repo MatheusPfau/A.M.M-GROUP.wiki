@@ -81,7 +81,8 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 ![CamadaDeAplicação](https://user-images.githubusercontent.com/80272512/170560623-2e0a61ea-803f-4ee4-ac64-406b3ff4bd2c.jpg)
 
 ### Camada de Domínio 
-![CamadaDominio](https://user-images.githubusercontent.com/80272512/170385886-59872799-b296-4fd3-84cb-eb109ab78a1f.jpg)
+![CamadaDeDomínio](https://user-images.githubusercontent.com/80272512/172073852-d78ded21-f204-4e9e-8f0d-1f29991be841.jpg)
+
 
 
 ## Diagrama de Componentes 
