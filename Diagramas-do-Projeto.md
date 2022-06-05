@@ -86,5 +86,5 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 
 ## Diagrama de Componentes 
-![DiagramaDeComponentes](https://user-images.githubusercontent.com/80272512/170563769-d2878157-a1e5-4dd1-8e23-16148fe3a624.jpg)
+![DiagramaDeComponentes_final](https://user-images.githubusercontent.com/80272512/172074627-dd13a48d-d770-4be9-821d-88a76a167ac0.jpg)
 
