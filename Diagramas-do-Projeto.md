@@ -68,7 +68,8 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 
 ## Diagrama de Camadas
-![DiagramaDeCamadas](https://user-images.githubusercontent.com/80272512/172073549-9c9f546f-97d9-4efa-aac3-d6609038cfbe.jpg)
+![DiagramaDeCamadas (1)](https://user-images.githubusercontent.com/80272512/172267112-60dd1220-435c-47bf-a140-a8cdfdc9c40b.jpg)
+
 
 
 
