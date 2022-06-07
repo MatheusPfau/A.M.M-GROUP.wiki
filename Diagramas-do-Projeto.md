@@ -44,6 +44,8 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 ### Publicar Eventos - Matheus Guarnieri Pfau Ferreira
 
+![Diagrama de Sequencia final final](https://user-images.githubusercontent.com/80272512/172272682-0122b78e-ee71-4dba-8555-12e5d97cdec5.jpg)
+
 ![Diagrama de Sequencia](https://user-images.githubusercontent.com/80272512/170588466-bba41d28-0559-4fb3-b0b7-c4b6902a9ba9.jpg)
 
 
