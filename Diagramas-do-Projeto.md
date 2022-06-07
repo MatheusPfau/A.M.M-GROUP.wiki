@@ -66,6 +66,8 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 
 ### Publicar Eventos - Matheus Guarnieri Pfau Ferreira
+![Classe de Projeto final final](https://user-images.githubusercontent.com/80272512/172274075-ad580565-9064-4800-8fea-e99c0aa86402.jpg)
+
 
 ![Classe de Projeto](https://user-images.githubusercontent.com/80272512/170594467-eafe58e1-65c9-4d4d-addb-1f32a1964f4f.jpg)
 
