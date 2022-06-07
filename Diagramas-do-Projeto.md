@@ -36,7 +36,8 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 ### Realizar Pedido - Manuela de Caria Bertanha
 
 
-![Diagrama_Sequência_Final](https://user-images.githubusercontent.com/80272512/170551507-6b103a6c-4675-4e64-b1c8-82d702c3063d.jpg)
+![SequenceDiagramFinal](https://user-images.githubusercontent.com/80272512/172273213-648551f7-3849-4cd1-a8f7-7fb64600ea36.jpg)
+
 
 
 
@@ -56,8 +57,9 @@ https://user-images.githubusercontent.com/80272512/166124969-33e87b2f-d6ae-4292-
 
 ### Realizar Pedido - Manuela de Caria Bertanha
 
+![ProjectDiagramFinal](https://user-images.githubusercontent.com/80272512/172273192-dc1c496f-c4c6-41a7-94a4-3236d5d3e160.jpg)
 
-![Diagrama_Classe_Projeto](https://user-images.githubusercontent.com/80272512/170558838-543554bf-8ac7-4a1c-907a-388e8b02f13f.jpg)
+
 
 
 
