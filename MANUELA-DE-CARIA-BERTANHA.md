@@ -46,16 +46,15 @@ Olá, me chamo Manuela Bertanha e sou estudante de Sistemas de Informação, na 
 
 # Diagrama de Sequência
 
-
-![Diagrama_Sequência_Final](https://user-images.githubusercontent.com/80272512/170551588-bc7849a2-5c27-4b20-9ab1-f6fd20caff58.jpg)
-
-
+![SequenceDiagramFinal](https://user-images.githubusercontent.com/80272512/172272940-a8678894-4e7e-4bca-b4c8-903b3003e565.jpg)
 
 
 # Diagrama de Classe de Projeto
 
+![ProjectDiagramFinal](https://user-images.githubusercontent.com/80272512/172273039-10e21005-e959-4a36-874e-233ca3b74183.jpg)
 
 
-![Diagrama_Classe_Projeto](https://user-images.githubusercontent.com/80272512/170558903-71509172-02f6-4ef3-989d-f6edbfe356d3.jpg)
+
+
 
 
