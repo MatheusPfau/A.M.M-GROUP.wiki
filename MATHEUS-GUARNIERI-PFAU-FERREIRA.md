@@ -38,6 +38,9 @@ Entusiasta por tecnologia, estou à procura de oportunidades de estágio nas ár
 
 
 # Diagrama de Classe de Projeto
+![Classe de Projeto final final](https://user-images.githubusercontent.com/80272512/172274109-324896ea-97d8-4a56-b0ac-67f3f3f926eb.jpg)
+
+
 ![Classe de Projeto](https://user-images.githubusercontent.com/80272512/170594565-339d7f80-518b-46f5-816c-84587b90f9d0.jpg)
 
 
